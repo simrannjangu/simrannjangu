@@ -21,15 +21,15 @@
 ```java
 public class Simranjot {
 
-    String university  = "Lovely Professional University (BCA)";
-    String location    = "Chandigarh, India";
+    String university   = "Lovely Professional University (BCA)";
+    String location     = "Chandigarh, India";
     String currentFocus = "Java Backend & Full Stack Development";
-    String lookingFor  = "Software Developer Internship";
-    String funFact     = "I debug more than I code — and I'm proud of it 😄";
+    String lookingFor   = "Software Developer Internship";
+    
 
     String[] currentlyLearning = {
         "Spring Boot REST APIs",
-        "Microservices Architecture",
+        "Microservices with Eureka Server",
         "System Design basics"
     };
 }
@@ -50,7 +50,8 @@ public class Simranjot {
 
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![JSP](https://img.shields.io/badge/JSP-Servlets-007396?style=for-the-badge&logo=java&logoColor=white)
+![JSP](https://img.shields.io/badge/JSP_Servlets-007396?style=for-the-badge&logo=java&logoColor=white)
+![Microservices](https://img.shields.io/badge/Microservices-Eureka-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
 
 **Frontend**
 
@@ -61,6 +62,7 @@ public class Simranjot {
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apachemaven&logoColor=white)
 ![Tomcat](https://img.shields.io/badge/Apache_Tomcat-F8DC75?style=for-the-badge&logo=apachetomcat&logoColor=black)
@@ -72,48 +74,59 @@ public class Simranjot {
 ### 🌍 [Traveller — Travel Booking Web App](https://github.com/simrannjangu/Traveller-web-app)
 > Full-stack travel booking platform with role-based access control
 
-- 👤 User registration, login, and package booking system
-- 🛡️ Admin Dashboard — view all bookings, users, contacts & tour searches
-- 🗄️ MySQL database with 4 tables, session-based authentication
-- ⚙️ Built with Java JSP, Servlets, MySQL, HTML, CSS — deployed on Apache Tomcat
+- 👤 User registration, login, and travel package booking system
+- 🛡️ Admin Dashboard — view all bookings, users, contact messages & tour searches
+- 🗄️ MySQL database with 4 tables; session-based authentication via adminGuard
+- ⚙️ Java JSP, Servlets, MySQL, HTML, CSS — deployed on Apache Tomcat
+
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 ---
 
-### 🎓 [Student Management System](https://github.com/simrannjangu/StudentManagement)
-> Microservices-based student & course management system
+### 🎓 [Student Management System — Microservices](https://github.com/simrannjangu/StudentManagement)
+> Distributed student & course management using Microservices architecture
 
-- 🧩 Built with Microservices architecture — separate StudentManagement & CourseService
+- 🧩 Two independent services — StudentManagement & CourseService
 - 🔍 Eureka Server for service discovery and registration
-- ⚙️ Built with Spring Boot, Spring Data JPA, Java, HTML, CSS
+- 🏗️ Each service has its own Controller-Service-Repository layered architecture
+- ⚙️ Spring Boot, Spring Data JPA, MySQL, HTML, CSS
+
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
 ---
 
 ### 🎵 [K9 Music Portfolio](https://github.com/simrannjangu/K9-portfolio)
-> My first big individual project — a music portfolio website for a friend
-- Built with pure HTML & CSS — my starting point as a developer 🌱
+> My first big individual project — a music portfolio website built for a friend
 
----
+- Built with pure HTML & CSS — where my developer journey began 🌱
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=simrannjangu&show_icons=true&theme=radical&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=simrannjangu&layout=compact&theme=radical&hide_border=true" width="40%" />
-</p>
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css3&logoColor=white)
 
 ---
 
 ## 🎯 Currently
 
-- 📚 Pursuing BCA at LPU (Expected 2027)
-- 🔭 Building backend projects with Spring Boot
-- 🌱 Learning REST APIs, Microservices & System Design
-- 💼 Actively looking for **Software Developer Internship**
+- 📚 Pursuing BCA at LPU — Expected Graduation 2027
+- 🔭 Building backend projects with Spring Boot & Microservices
+- 🌱 Learning REST APIs, System Design & Cloud basics
+- 💼 Actively looking for a **Software Developer Internship**
+
+---
+
+## 📜 Certifications
+
+- 🏆 Java Full Stack Development — Aug 2025 to Feb 2026
+- 🌐 Web Development Certification — Jan 2025 to Mar 2025
 
 ---
 
 <p align="center">
-  <em>"First, solve the problem. Then, write the code." – John Johnson</em>
+  <em>"First, solve the problem. Then, write the code."</em>
 </p>
 
 <p align="center">
